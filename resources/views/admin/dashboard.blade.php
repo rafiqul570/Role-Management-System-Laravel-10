@@ -1,7 +1,8 @@
-@extends('layouts.admin-template')
+	@extends('layouts.admin-template')
 
-@section('title','Admin Dashboard')
+	@section('title','Admin Dashboard')
 
-@section('content')
-    
-@endsection
+	@section('content')
+	    
+	@endsection
+
